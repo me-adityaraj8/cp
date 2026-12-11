@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 6 | 6 |
+| 7 | 6 |
 
 ---
 
@@ -16,7 +16,7 @@
 - [data structures](#data-structures) (1)
 - [greedy](#greedy) (2)
 - [implementation](#implementation) (3)
-- [math](#math) (1)
+- [math](#math) (2)
 - [strings](#strings) (1)
 
 ---
@@ -55,6 +55,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 233A | [Perfect Permutation](https://codeforces.com/contest/233/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/me-adityaraj8/cp/blob/HEAD/233/A%20-%20Perfect%20Permutation/solution.cpp) |
+| 1023B | [Pair of Toys](https://codeforces.com/contest/1023/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1023/B%20-%20Pair%20of%20Toys/solution.cpp) |
 
 ### strings
 
