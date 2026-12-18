@@ -30,20 +30,13 @@ typedef vector<pll> vpll;
 #define fi first
 #define se second
 #define pb push_back
-#define yes cout << "YES" << endl;
-#define no cout << "NO" << endl;
-#define test(t)                                                                \
-  int t;                                                                       \
-  cin >> t;                                                                    \
-  while (t--)
+#define yes cout<<"YES"<<endl;
+#define no cout<<"NO"<<endl;
+#define test(t) int t; cin >> t; while (t--)
 #define f(i, a, b) for (int i = (a); i < (b); ++i)
 #define fr(i, a, b) for (int i = (b) - 1; i >= (a); --i)
-#define fast                                                                   \
-  ios_base::sync_with_stdio(false);                                            \
-  cin.tie(NULL);                                                               \
-  cout.tie(NULL);
-#define cmpVec(a, b)                                                           \
-  ((a).size() == (b).size() && equal((a).begin(), (a).end(), (b).begin()))
+#define fast ios_base::sync_with_stdio(false); cin.tie(NULL); cout.tie(NULL);
+#define cmpVec(a, b) ((a).size() == (b).size() && equal((a).begin(), (a).end(), (b).begin()))
  
 // ================= Constants =================
 constexpr int INF = 1 << 30, Mod = 1e9 + 7;
@@ -57,36 +50,36 @@ constexpr ll LINF = 1LL << 62;
 #define mx5 200005
  
 // ================= Template Helpers =================
-template <typename T = int> using Pair = pair<T, T>;
+template <typename T = int>
+using Pair = pair<T, T>;
 vector<string> RET = {"NO", "YES"};
  
-template <typename T = int> istream &operator>>(istream &in, vector<T> &v) {
-  for (auto &x : v)
-    in >> x;
-  return in;
+template <typename T = int>
+istream &operator>>(istream &in, vector<T> &v) {
+    for (auto &x : v) in >> x;
+    return in;
 }
  
 template <typename T = int>
 ostream &operator<<(ostream &out, const vector<T> &v) {
-  for (const T &x : v)
-    out << x << ' ';
-  return out;
+    for (const T &x : v) out << x << ' ';
+    return out;
 }
  
 // ================= Extra Helper Functions =================
-template <typename T> T maxOccurringElement(const vector<T> &v) {
-  unordered_map<T, int> freq;
-  for (auto &x : v)
-    freq[x]++;
-  T ans = v[0];
-  int maxFreq = 0;
-  for (auto &[key, val] : freq) {
-    if (val > maxFreq || (val == maxFreq && key < ans)) {
-      maxFreq = val;
-      ans = key;
+template <typename T>
+T maxOccurringElement(const vector<T> &v) {
+    unordered_map<T, int> freq;
+    for (auto &x : v) freq[x]++;
+    T ans = v[0];
+    int maxFreq = 0;
+    for (auto &[key, val] : freq) {
+        if (val > maxFreq || (val == maxFreq && key < ans)) {
+            maxFreq = val;
+            ans = key;
+        }
     }
-  }
-  return ans;
+    return ans;
 }
  
 int maxElement(vector<int> &v) { return *max_element(all(v)); }
@@ -96,25 +89,29 @@ ll gcd(ll a, ll b) { return b ? gcd(b, a % b) : a; }
 ll lcm(ll a, ll b) { return a / gcd(a, b) * b; }
  
 void solve() {
-  int n, m, k;
-  cin >> n >> m >> k;
-  vi a(n);
-  cin >> a;
-  sort(all(a));
-  vi d;
-  f(i, 0, n - 1) d.pb(a[i + 1] - a[i] - 1);
-  sort(all(d));
-  ll ans = n;
-  f(i, 0, n - k) ans += d[i];
-  cout << ans << endl;
+        ll n,m,k;
+    cin>>n>>m>>k;
+    vll b(n); cin>>b;
+    ll ans=b[n-1]-b[0]+1;
+ 
+    vll gaps;
+    for(int i=0;i+1<n;i++){
+        gaps.pb(b[i+1]-b[i]-1);
+    }
+    sort(rall(gaps));
+    // vout(gaps)
+    for(int i=0;i<min(k-1,(ll)gaps.size());i++){
+        ans-=gaps[i];
+    }
+    cout<<ans<<endl;
 }
  
 int main() {
-  fast;
-  int test_cases = 1;
-  // cin >> test_cases;
-  while (test_cases--) {
-    solve();
-  }
-  return 0;
+    fast;
+    int test_cases = 1;
+    //cin >> test_cases;
+    while (test_cases--) {
+        solve();
+    }
+    return 0;
 }
