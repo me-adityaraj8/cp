@@ -6,20 +6,24 @@
 
 | Total Problems | Topics |
 |---|---|
-| 12 | 10 |
+| 13 | 14 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [bitmasks](#bitmasks) (1)
-- [brute force](#brute-force) (4)
-- [constructive algorithms](#constructive-algorithms) (2)
+- [brute force](#brute-force) (5)
+- [constructive algorithms](#constructive-algorithms) (3)
 - [data structures](#data-structures) (1)
+- [dfs and similar](#dfs-and-similar) (1)
+- [dp](#dp) (1)
+- [graphs](#graphs) (1)
 - [greedy](#greedy) (6)
 - [implementation](#implementation) (4)
 - [math](#math) (4)
 - [number theory](#number-theory) (2)
+- [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (2)
 - [strings](#strings) (1)
 
@@ -38,6 +42,7 @@
 | 214A | [System of Equations](https://codeforces.com/contest/214/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/me-adityaraj8/cp/blob/HEAD/214/A%20-%20System%20of%20Equations/solution.cpp) |
 | 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/me-adityaraj8/cp/blob/HEAD/231/A%20-%20Team/solution.cpp) |
 | 1428C | [ABBB](https://codeforces.com/contest/1428/problem/C) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1428/C%20-%20ABBB/solution.cpp) |
+| 1948C | [Arrow Path](https://codeforces.com/contest/1948/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1948/C%20-%20Arrow%20Path/solution.cpp) |
 | 2039C1 | [Shohag Loves XOR (Easy Version)](https://codeforces.com/contest/2039/problem/C1) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2039/C1%20-%20Shohag%20Loves%20XOR%20(Easy%20Version)/solution.cpp) |
 
 ### constructive algorithms
@@ -46,12 +51,31 @@
 |---|---------|------------|----------|
 | 1178D | [Prime Graph](https://codeforces.com/contest/1178/problem/D) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1178/D%20-%20Prime%20Graph/solution.cpp) |
 | 1761B | [Elimination of a Ring](https://codeforces.com/contest/1761/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1761/B%20-%20Elimination%20of%20a%20Ring/solution.cpp) |
+| 1948C | [Arrow Path](https://codeforces.com/contest/1948/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1948/C%20-%20Arrow%20Path/solution.cpp) |
 
 ### data structures
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1428C | [ABBB](https://codeforces.com/contest/1428/problem/C) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1428/C%20-%20ABBB/solution.cpp) |
+
+### dfs and similar
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1948C | [Arrow Path](https://codeforces.com/contest/1948/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1948/C%20-%20Arrow%20Path/solution.cpp) |
+
+### dp
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1948C | [Arrow Path](https://codeforces.com/contest/1948/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1948/C%20-%20Arrow%20Path/solution.cpp) |
+
+### graphs
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1948C | [Arrow Path](https://codeforces.com/contest/1948/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1948/C%20-%20Arrow%20Path/solution.cpp) |
 
 ### greedy
 
@@ -88,6 +112,12 @@
 |---|---------|------------|----------|
 | 1178D | [Prime Graph](https://codeforces.com/contest/1178/problem/D) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1178/D%20-%20Prime%20Graph/solution.cpp) |
 | 2039C1 | [Shohag Loves XOR (Easy Version)](https://codeforces.com/contest/2039/problem/C1) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2039/C1%20-%20Shohag%20Loves%20XOR%20(Easy%20Version)/solution.cpp) |
+
+### shortest paths
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1948C | [Arrow Path](https://codeforces.com/contest/1948/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1948/C%20-%20Arrow%20Path/solution.cpp) |
 
 ### sortings
 
