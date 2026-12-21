@@ -6,26 +6,28 @@
 
 | Total Problems | Topics |
 |---|---|
-| 14 | 14 |
+| 15 | 16 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [bitmasks](#bitmasks) (1)
+- [bitmasks](#bitmasks) (2)
 - [brute force](#brute-force) (6)
-- [constructive algorithms](#constructive-algorithms) (3)
-- [data structures](#data-structures) (1)
+- [constructive algorithms](#constructive-algorithms) (4)
+- [data structures](#data-structures) (2)
 - [dfs and similar](#dfs-and-similar) (1)
 - [dp](#dp) (1)
 - [graphs](#graphs) (1)
 - [greedy](#greedy) (7)
 - [implementation](#implementation) (5)
-- [math](#math) (5)
+- [math](#math) (6)
 - [number theory](#number-theory) (2)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (2)
+- [string suffix structures](#string-suffix-structures) (1)
 - [strings](#strings) (2)
+- [trees](#trees) (1)
 
 ---
 
@@ -33,6 +35,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1895D | [XOR Construction](https://codeforces.com/contest/1895/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1895/D%20-%20XOR%20Construction/solution.cpp) |
 | 2039C1 | [Shohag Loves XOR (Easy Version)](https://codeforces.com/contest/2039/problem/C1) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2039/C1%20-%20Shohag%20Loves%20XOR%20(Easy%20Version)/solution.cpp) |
 
 ### brute force
@@ -52,6 +55,7 @@
 |---|---------|------------|----------|
 | 1178D | [Prime Graph](https://codeforces.com/contest/1178/problem/D) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1178/D%20-%20Prime%20Graph/solution.cpp) |
 | 1761B | [Elimination of a Ring](https://codeforces.com/contest/1761/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1761/B%20-%20Elimination%20of%20a%20Ring/solution.cpp) |
+| 1895D | [XOR Construction](https://codeforces.com/contest/1895/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1895/D%20-%20XOR%20Construction/solution.cpp) |
 | 1948C | [Arrow Path](https://codeforces.com/contest/1948/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1948/C%20-%20Arrow%20Path/solution.cpp) |
 
 ### data structures
@@ -59,6 +63,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1428C | [ABBB](https://codeforces.com/contest/1428/problem/C) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1428/C%20-%20ABBB/solution.cpp) |
+| 1895D | [XOR Construction](https://codeforces.com/contest/1895/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1895/D%20-%20XOR%20Construction/solution.cpp) |
 
 ### dfs and similar
 
@@ -108,6 +113,7 @@
 | 1023B | [Pair of Toys](https://codeforces.com/contest/1023/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1023/B%20-%20Pair%20of%20Toys/solution.cpp) |
 | 1178D | [Prime Graph](https://codeforces.com/contest/1178/problem/D) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1178/D%20-%20Prime%20Graph/solution.cpp) |
 | 1676C | [Most Similar Words](https://codeforces.com/contest/1676/problem/C) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1676/C%20-%20Most%20Similar%20Words/solution.cpp) |
+| 1895D | [XOR Construction](https://codeforces.com/contest/1895/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1895/D%20-%20XOR%20Construction/solution.cpp) |
 | 2039C1 | [Shohag Loves XOR (Easy Version)](https://codeforces.com/contest/2039/problem/C1) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2039/C1%20-%20Shohag%20Loves%20XOR%20(Easy%20Version)/solution.cpp) |
 
 ### number theory
@@ -130,12 +136,24 @@
 | 1110B | [Tape](https://codeforces.com/contest/1110/problem/B) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1110/B%20-%20Tape/solution.cpp) |
 | 1148D | [Dirty Deeds Done Dirt Cheap](https://codeforces.com/contest/1148/problem/D) | 1800 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1148/D%20-%20Dirty%20Deeds%20Done%20Dirt%20Cheap/solution.cpp) |
 
+### string suffix structures
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1895D | [XOR Construction](https://codeforces.com/contest/1895/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1895/D%20-%20XOR%20Construction/solution.cpp) |
+
 ### strings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1428C | [ABBB](https://codeforces.com/contest/1428/problem/C) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1428/C%20-%20ABBB/solution.cpp) |
 | 1676C | [Most Similar Words](https://codeforces.com/contest/1676/problem/C) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1676/C%20-%20Most%20Similar%20Words/solution.cpp) |
+
+### trees
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1895D | [XOR Construction](https://codeforces.com/contest/1895/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1895/D%20-%20XOR%20Construction/solution.cpp) |
 
 ---
 
