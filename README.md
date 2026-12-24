@@ -6,12 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 20 | 18 |
+| 21 | 19 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [Uncategorized](#uncategorized) (1)
 - [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (2)
 - [brute force](#brute-force) (9)
@@ -32,6 +33,12 @@
 - [trees](#trees) (1)
 
 ---
+
+### Uncategorized
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
 
 ### binary search
 
