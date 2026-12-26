@@ -6,24 +6,24 @@
 
 | Total Problems | Topics |
 |---|---|
-| 22 | 21 |
+| 23 | 21 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (1)
-- [binary search](#binary-search) (1)
+- [binary search](#binary-search) (2)
 - [bitmasks](#bitmasks) (2)
 - [brute force](#brute-force) (9)
 - [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (4)
-- [data structures](#data-structures) (4)
+- [data structures](#data-structures) (5)
 - [dfs and similar](#dfs-and-similar) (1)
 - [divide and conquer](#divide-and-conquer) (1)
-- [dp](#dp) (1)
+- [dp](#dp) (2)
 - [graphs](#graphs) (1)
-- [greedy](#greedy) (10)
+- [greedy](#greedy) (11)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (5)
 - [math](#math) (8)
@@ -47,6 +47,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1676E | [Eating Queries](https://codeforces.com/contest/1676/problem/E) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1676/E%20-%20Eating%20Queries/solution.cpp) |
+| 2029C | [New Rating](https://codeforces.com/contest/2029/problem/C) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2029/C%20-%20New%20Rating/solution.cpp) |
 
 ### bitmasks
 
@@ -91,6 +92,7 @@
 | 1428C | [ABBB](https://codeforces.com/contest/1428/problem/C) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1428/C%20-%20ABBB/solution.cpp) |
 | 1676H2 | [Maximum Crossings (Hard Version)](https://codeforces.com/contest/1676/problem/H2) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1676/H2%20-%20Maximum%20Crossings%20(Hard%20Version)/solution.cpp) |
 | 1895D | [XOR Construction](https://codeforces.com/contest/1895/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1895/D%20-%20XOR%20Construction/solution.cpp) |
+| 2029C | [New Rating](https://codeforces.com/contest/2029/problem/C) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2029/C%20-%20New%20Rating/solution.cpp) |
 | 2305E | [No Trace](https://codeforces.com/contest/2305/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2305/E%20-%20No%20Trace/solution.cpp) |
 
 ### dfs and similar
@@ -110,6 +112,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 1948C | [Arrow Path](https://codeforces.com/contest/1948/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1948/C%20-%20Arrow%20Path/solution.cpp) |
+| 2029C | [New Rating](https://codeforces.com/contest/2029/problem/C) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2029/C%20-%20New%20Rating/solution.cpp) |
 
 ### graphs
 
@@ -130,6 +133,7 @@
 | 1676E | [Eating Queries](https://codeforces.com/contest/1676/problem/E) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1676/E%20-%20Eating%20Queries/solution.cpp) |
 | 1761B | [Elimination of a Ring](https://codeforces.com/contest/1761/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1761/B%20-%20Elimination%20of%20a%20Ring/solution.cpp) |
 | 1804C | [Pull Your Luck](https://codeforces.com/contest/1804/problem/C) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1804/C%20-%20Pull%20Your%20Luck/solution.cpp) |
+| 2029C | [New Rating](https://codeforces.com/contest/2029/problem/C) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2029/C%20-%20New%20Rating/solution.cpp) |
 | 2305E | [No Trace](https://codeforces.com/contest/2305/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2305/E%20-%20No%20Trace/solution.cpp) |
 
 ### hashing
