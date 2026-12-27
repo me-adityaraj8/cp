@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 23 | 21 |
+| 24 | 21 |
 
 ---
 
@@ -14,16 +14,16 @@
 
 - [Uncategorized](#uncategorized) (1)
 - [binary search](#binary-search) (2)
-- [bitmasks](#bitmasks) (2)
+- [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (9)
 - [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (4)
-- [data structures](#data-structures) (5)
+- [data structures](#data-structures) (6)
 - [dfs and similar](#dfs-and-similar) (1)
 - [divide and conquer](#divide-and-conquer) (1)
 - [dp](#dp) (2)
 - [graphs](#graphs) (1)
-- [greedy](#greedy) (11)
+- [greedy](#greedy) (12)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (5)
 - [math](#math) (8)
@@ -55,6 +55,7 @@
 |---|---------|------------|----------|
 | 1895D | [XOR Construction](https://codeforces.com/contest/1895/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1895/D%20-%20XOR%20Construction/solution.cpp) |
 | 2039C1 | [Shohag Loves XOR (Easy Version)](https://codeforces.com/contest/2039/problem/C1) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2039/C1%20-%20Shohag%20Loves%20XOR%20(Easy%20Version)/solution.cpp) |
+| 2305D | [Separate Lily Pads](https://codeforces.com/contest/2305/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2305/D%20-%20Separate%20Lily%20Pads/solution.cpp) |
 
 ### brute force
 
@@ -93,6 +94,7 @@
 | 1676H2 | [Maximum Crossings (Hard Version)](https://codeforces.com/contest/1676/problem/H2) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1676/H2%20-%20Maximum%20Crossings%20(Hard%20Version)/solution.cpp) |
 | 1895D | [XOR Construction](https://codeforces.com/contest/1895/problem/D) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1895/D%20-%20XOR%20Construction/solution.cpp) |
 | 2029C | [New Rating](https://codeforces.com/contest/2029/problem/C) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2029/C%20-%20New%20Rating/solution.cpp) |
+| 2305D | [Separate Lily Pads](https://codeforces.com/contest/2305/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2305/D%20-%20Separate%20Lily%20Pads/solution.cpp) |
 | 2305E | [No Trace](https://codeforces.com/contest/2305/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2305/E%20-%20No%20Trace/solution.cpp) |
 
 ### dfs and similar
@@ -134,6 +136,7 @@
 | 1761B | [Elimination of a Ring](https://codeforces.com/contest/1761/problem/B) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1761/B%20-%20Elimination%20of%20a%20Ring/solution.cpp) |
 | 1804C | [Pull Your Luck](https://codeforces.com/contest/1804/problem/C) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/1804/C%20-%20Pull%20Your%20Luck/solution.cpp) |
 | 2029C | [New Rating](https://codeforces.com/contest/2029/problem/C) | 1700 | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2029/C%20-%20New%20Rating/solution.cpp) |
+| 2305D | [Separate Lily Pads](https://codeforces.com/contest/2305/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2305/D%20-%20Separate%20Lily%20Pads/solution.cpp) |
 | 2305E | [No Trace](https://codeforces.com/contest/2305/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/me-adityaraj8/cp/blob/HEAD/2305/E%20-%20No%20Trace/solution.cpp) |
 
 ### hashing
